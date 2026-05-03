@@ -1,0 +1,172 @@
+/* Block Dash Grid Styles */
+
+.block-dash-grid-container {
+    padding: 0.5rem;
+}
+
+.dash-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+/* Tablet: 3-4 columns */
+@media (min-width: 576px) {
+    .dash-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop: 4-6 columns */
+@media (min-width: 768px) {
+    .dash-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .dash-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .dash-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+.dash-grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 0.5rem;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    min-height: 5rem;
+    text-align: center;
+}
+
+.dash-grid-item:hover,
+.dash-grid-item:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-decoration: none;
+}
+
+.dash-grid-item:focus {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+.dash-grid-icon {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.dash-grid-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #333;
+    line-height: 1.2;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Admin management page styles */
+.dash-grid-manage-table .sortorder-cell {
+    width: 60px;
+}
+
+.dash-grid-manage-table .actions-cell {
+    width: 120px;
+}
+
+.dash-grid-manage-table .icon-preview {
+    font-size: 1.25rem;
+    margin-right: 0.5rem;
+}
+
+.dash-grid-manage-table .color-swatch {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+/* Icon picker styles */
+.icon-picker-container {
+    position: relative;
+}
+
+.icon-picker-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 250px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    display: none;
+}
+
+.icon-picker-dropdown.show {
+    display: block;
+}
+
+.icon-picker-item {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.icon-picker-item:hover,
+.icon-picker-item:focus {
+    background-color: #f0f0f0;
+}
+
+.icon-picker-item i {
+    width: 24px;
+    margin-right: 0.75rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.icon-picker-item .icon-name {
+    font-size: 0.875rem;
+    color: #666;
+}
+
+.icon-picker-search {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 0.25rem;
+}
+
+.icon-picker-selected {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 0.25rem;
+    margin-top: 0.5rem;
+}
+
+.icon-picker-selected i {
+    font-size: 1.25rem;
+    margin-right: 0.5rem;
+}

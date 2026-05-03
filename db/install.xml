@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="blocks/dash_grid/db" VERSION="20260502" COMMENT="XMLDB file for block_dash_grid">
+  <TABLES>
+    <TABLE NAME="block_dash_grid_buttons" COMMENT="Navigation buttons for the dash_grid block">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="name" TYPE="char" LENGTH="255" NOTNULL="true" SEQUENCE="false" COMMENT="Button label"/>
+        <FIELD NAME="url" TYPE="char" LENGTH="1333" NOTNULL="true" SEQUENCE="false" COMMENT="Internal Moodle URL"/>
+        <FIELD NAME="icon" TYPE="char" LENGTH="100" NOTNULL="true" DEFAULT="fa-link" SEQUENCE="false" COMMENT="Font Awesome icon class"/>
+        <FIELD NAME="roles" TYPE="text" NOTNULL="false" SEQUENCE="false" COMMENT="JSON array of role IDs allowed to see this button"/>
+        <FIELD NAME="bgcolor" TYPE="char" LENGTH="20" NOTNULL="false" SEQUENCE="false" COMMENT="Background color hex or null for auto"/>
+        <FIELD NAME="iconcolor" TYPE="char" LENGTH="20" NOTNULL="false" DEFAULT="#333333" SEQUENCE="false" COMMENT="Icon color hex"/>
+        <FIELD NAME="sortorder" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0" SEQUENCE="false" COMMENT="Display order"/>
+        <FIELD NAME="enabled" TYPE="int" LENGTH="1" NOTNULL="true" DEFAULT="1" SEQUENCE="false" COMMENT="Whether button is enabled"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0" SEQUENCE="false"/>
+        <FIELD NAME="timemodified" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0" SEQUENCE="false"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+      </KEYS>
+      <INDEXES>
+        <INDEX NAME="idx_enabled_sortorder" UNIQUE="false" FIELDS="enabled, sortorder"/>
+      </INDEXES>
+    </TABLE>
+  </TABLES>
+</XMLDB>
